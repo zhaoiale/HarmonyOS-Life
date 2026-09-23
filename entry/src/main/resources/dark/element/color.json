@@ -1,0 +1,116 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#0D0F1A"
+    },
+    {
+      "name": "page_bg",
+      "value": "#10141C"
+    },
+    {
+      "name": "card_bg",
+      "value": "#1B222C"
+    },
+    {
+      "name": "brand_blue",
+      "value": "#4C8DFF"
+    },
+    {
+      "name": "brand_blue_light",
+      "value": "#24385E"
+    },
+    {
+      "name": "gradient_start",
+      "value": "#2E5BDE"
+    },
+    {
+      "name": "gradient_end",
+      "value": "#5E93FF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#F0F3F8"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#B8C0CC"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#8A93A2"
+    },
+    {
+      "name": "text_on_brand",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "tab_inactive",
+      "value": "#7A8494"
+    },
+    {
+      "name": "divider",
+      "value": "#2A323E"
+    },
+    {
+      "name": "warning_bg",
+      "value": "#3A2E14"
+    },
+    {
+      "name": "warning_border",
+      "value": "#6B4E14"
+    },
+    {
+      "name": "warning_text",
+      "value": "#FFD27A"
+    },
+    {
+      "name": "user_bubble",
+      "value": "#2B5FD9"
+    },
+    {
+      "name": "ai_bubble",
+      "value": "#1B222C"
+    },
+    {
+      "name": "input_bg",
+      "value": "#232B37"
+    },
+    {
+      "name": "tab_bar_bg",
+      "value": "#161B24"
+    },
+    {
+      "name": "weather_card_grad_start",
+      "value": "#1B2A52"
+    },
+    {
+      "name": "weather_card_grad_end",
+      "value": "#131F3E"
+    },
+    {
+      "name": "weather_card_temp",
+      "value": "#F2F5FF"
+    },
+    {
+      "name": "weather_card_text",
+      "value": "#C9D4F2"
+    },
+    {
+      "name": "weather_card_metric",
+      "value": "#A3B1D6"
+    },
+    {
+      "name": "weather_card_divider",
+      "value": "#46537A"
+    },
+    {
+      "name": "weather_card_mask",
+      "value": "#59000000"
+    },
+    {
+      "name": "weather_bg_mask",
+      "value": "#66000000"
+    }
+  ]
+}

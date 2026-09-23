@@ -1,0 +1,40 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyOS Life 综合练习应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "鸿蒙生活主入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyOS Life"
+    },
+    {
+      "name": "app_name",
+      "value": "鸿蒙生活"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "天气服务卡片"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "快捷查看当前城市的实时天气"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于获取当前位置以展示实时天气"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "用于语音输入对话内容"
+    },
+    {
+      "name": "gallery_reason",
+      "value": "用于把分享的天气卡片保存到相册"
+    }
+  ]
+}
