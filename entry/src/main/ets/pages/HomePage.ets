@@ -669,17 +669,30 @@ export struct HomePage {
   private async saveWeatherCardImage(context: common.UIAbilityContext, pixelMap: image.PixelMap): Promise<void> {
     try {
       // 3. 在相册创建一张 jpg（返回可写 uri）
-      const helper = photoAccessHelper.getPhotoAccessHelper(context);
+      const helper: photoAccessHelper.PhotoAccessHelper = photoAccessHelper.getPhotoAccessHelper(context);
       const uri: string = await helper.createAsset(photoAccessHelper.PhotoType.IMAGE, 'jpg');
       // 4. 打开文件句柄，用 imagePacker 压缩编码后写入
-      const file = fs.openSync(uri, fs.OpenMode.READ_WRITE | fs.OpenMode.CREATE);
-      const packer = image.createImagePacker();
-      await packer.packToFile(pixelMap, file.fd, { format: 'image/jpeg', quality: 95 });
-      await packer.release();
-      fs.closeSync(file.fd);
+      const file: fs.File = await fs.open(uri, fs.OpenMode.READ_WRITE | fs.OpenMode.CREATE);
+      try {
+        const packer: image.ImagePacker = image.createImagePacker();
+        try {
+          const options: image.PackingOption = { format: 'image/jpeg', quality: 95 };
+          await packer.packToFile(pixelMap, file.fd, options);
+        } finally {
+          await packer.release();
+        }
+      } finally {
+        await fs.close(file);
+      }
       this.toast('天气卡片已保存到相册');
     } catch (e) {
       this.toast('保存失败，请重试');
+    } finally {
+      try {
+        await pixelMap.release();
+      } catch (e) {
+        // 截图释放失败不影响保存结果
+      }
     }
   }
 
